@@ -49,11 +49,13 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 
 | Captura corregida 1 | Captura corregida 2 | Captura corregida 3 | Captura corregida 4 |
 | --- | --- | --- | --- |
-| ![Nueva captura 1](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A36%3A58.jpeg) | ![Nueva captura 2](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A36%3A59.jpeg) | ![Nueva captura 3](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A36%3A59%20(1).jpeg) | ![Nueva captura 4](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A36%3A59%20(2).jpeg) |
+| ![Nueva captura 1](Capturas%20Sprint%20!%20Corregidas/imagen01.jpeg) | ![Nueva captura 2](Capturas%20Sprint%20!%20Corregidas/imagen02.jpeg) | ![Nueva captura 3](Capturas%20Sprint%20!%20Corregidas/imagen03.jpeg) | ![Nueva captura 4](Capturas%20Sprint%20!%20Corregidas/imagen04.jpeg) |
 
 | Captura corregida 5 | Captura corregida 6 | Captura corregida 7 | Captura corregida 8 |
 | --- | --- | --- | --- |
-| ![Nueva captura 5](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A37%3A03.jpeg) | ![Nueva captura 6](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A37%3A06.jpeg) | ![Nueva captura 7](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A37%3A10.jpeg) | ![Nueva captura 8](Capturas%20Sprint%20!%20Corregidas/Imagen%20de%20WhatsApp%202026-12-08%20a%20las%2016%3A37%3A13.jpeg) |
+| ![Nueva captura 5](Capturas%20Sprint%20!%20Corregidas/imagen05.jpeg) | ![Nueva captura 6](Capturas%20Sprint%20!%20Corregidas/imagen06.jpeg) | ![Nueva captura 7](Capturas%20Sprint%20!%20Corregidas/imagen07.jpeg) | ![Nueva captura 8](Capturas%20Sprint%20!%20Corregidas/imagen08.jpeg) |
+
+
 
 ## Sprint 2 · Servicios *(en preparación)*
 

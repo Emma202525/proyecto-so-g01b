@@ -1,0 +1,21 @@
+# Sprint 1 - Comandos ejecutados y verificados (proyecto-so-g01b)
+
+# === VM Grafica: g01b-grafica (Kubuntu - IP 192.168.56.101) ===
+date
+date && df -h
+date && cat /etc/fstab
+partitionmanager &
+date && ip -br a
+date && ping -c 4 <IP_DE_CONSOLA>
+ssh <usuario_consola>@<IP_DE_CONSOLA>
+date && cat ~/codigo_sprint1.txt
+
+# === VM Consola: g01b-consola (Debian 13) ===
+date && cat /etc/fstab
+date && make --version | head -n 1 && rsync --version | head -n 1 && curl --version | head -n 1 && git --version && wget --version | head -n 1
+date && ip -br a
+date && ping -c 4 192.168.56.101
+date && sudo systemctl status ssh --no-pager
+
+# === Dentro de la sesion SSH (desde Kubuntu hacia Debian) ===
+date && hostname && whoami

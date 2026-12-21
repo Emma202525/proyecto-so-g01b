@@ -1,0 +1,38 @@
+# Sprint 3 - Comandos ejecutados (g01b-consola / g01b-grafica)
+# Codigo del sprint: ND01-KXJ8
+# Imagen Docker Hub: emmaalvarez/so2026-p2:1.0
+
+date
+cat ~/codigo_sprint3.txt
+
+# Dockerfile y construccion
+docker build -t emmaalvarez/so2026-p2:1.0 .
+docker images
+
+# Ciclo de contenedor
+docker run -dit --name prueba-g01b emmaalvarez/so2026-p2:1.0 bash
+docker ps -a
+docker exec prueba-g01b sh -c "whoami && git --version"
+docker logs prueba-g01b
+docker inspect --format '{{.Name}} {{.State.Status}} {{.Config.User}}' prueba-g01b
+docker stop prueba-g01b
+docker rm prueba-g01b
+
+# Docker Hub (push / borrar local / pull)
+docker push emmaalvarez/so2026-p2:1.0
+docker rmi emmaalvarez/so2026-p2:1.0
+docker pull emmaalvarez/so2026-p2:1.0
+
+# Kubernetes (Minikube)
+minikube start --driver=docker --cpus=2 --memory=2048
+kubectl get nodes && date
+kubectl apply -f ~/sprint3-docker/deploy-g01b.yaml
+kubectl get pods -o wide
+kubectl exec $(kubectl get pods -l app=g01b-app -o name | head -n1) -- whoami
+kubectl exec $(kubectl get pods -l app=g01b-app -o name | head -n1) -- git --version
+kubectl scale deployment g01b-app --replicas=4 && kubectl get pods -o wide
+kubectl delete $(kubectl get pods -l app=g01b-app -o name | head -n1) && kubectl get pods -o wide && date
+
+# Validacion YAML y codigo en ambas VMs
+kubectl apply --dry-run=client -f ~/sprint3-docker/deploy-g01b.yaml
+echo "ND01-KXJ8" > ~/codigo_sprint3.txt && cat ~/codigo_sprint3.txt && date

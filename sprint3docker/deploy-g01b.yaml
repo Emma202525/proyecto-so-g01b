@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: g01b-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: g01b-app
+  template:
+    metadata:
+      labels:
+        app: g01b-app
+    spec:
+      containers:
+      - name: app
+        image: emmaalvarez/so2026-p2:1.0
+        command: ["sleep", "infinity"]
+

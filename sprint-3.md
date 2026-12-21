@@ -4,7 +4,7 @@
 
 - **Repositorio:** [Emma202525/proyecto-so-g01b](https://github.com/Emma202525/proyecto-so-g01b)
 - **Docker Hub:** `emmaalvarez/so2026-p2:1.0`
-- **Video de demostración (YouTube):** `[PEGAR_AQUI_EL_ENLACE_DEL_VIDEO]`
+- **Video de demostración (YouTube):** [https://youtu.be/dHk_SD0S10k?si=BCJmT3XYAl0vp1LS](https://youtu.be/dHk_SD0S10k?si=BCJmT3XYAl0vp1LS)
 - **Archivos en repositorio:** [`Dockerfile`](sprint3docker/Dockerfile) · [`deploy-g01b.yaml`](sprint3docker/deploy-g01b.yaml) · [`codigo_sprint3.txt`](sprint3docker/codigo_sprint3.txt) · [`comandos_sprint3.txt`](sprint3docker/comandos_sprint3.txt)
 
 ## Evidencias (`capturas sprint3`)
@@ -30,3 +30,4 @@ minikube start --driver=docker --cpus=2 --memory=2048
 kubectl get nodes && kubectl apply -f ~/sprint3-docker/deploy-g01b.yaml && kubectl get pods -o wide
 kubectl scale deployment g01b-app --replicas=4 && kubectl get pods -o wide
 kubectl delete $(kubectl get pods -l app=g01b-app -o name | head -n1) && kubectl get pods -o wide
+
